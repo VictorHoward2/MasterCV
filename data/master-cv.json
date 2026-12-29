@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "meta": {
+    "lang": "en",
+    "title": "Nguyen Quang Huy — Software Developer | AI & LLM Engineer | Penetration Tester",
+    "description": "Master CV of Nguyen Quang Huy — Software Developer, AI & LLM Engineer, and Penetration Tester with 3 years of experience at Samsung.",
+    "accentColor": "#1d4ed8",
+    "pdfFileName": "CV_Nguyen_Quang_Huy.pdf",
+    "showSampleBanner": false,
+    "labels": {
+      "summary": "Professional Summary",
+      "experience": "Work Experience",
+      "projects": "Key Technical Projects",
+      "skills": "Technical & Core Skills",
+      "education": "Education",
+      "certifications": "Certifications",
+      "languages": "Languages",
+      "credential": "Verify Credential",
+      "techAria": "Technologies",
+      "navAria": "CV Navigation",
+      "contactAria": "Contact Information",
+      "printPdf": "Download PDF",
+      "updatedAt": "Updated"
+    },
+    "navLabels": {
+      "summary": "Summary",
+      "experience": "Experience",
+      "projects": "Projects",
+      "skills": "Skills",
+      "education": "Education"
+    },
+    "updatedAt": "12/2026"
+  },
+  "basics": {
+    "name": "NGUYEN QUANG HUY",
+    "headline": "Software Developer · AI & LLM Engineer · Penetration Tester",
+    "location": "Hanoi, Vietnam",
+    "email": "quanghuy14219@gmail.com",
+    "phone": "0968521211",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/VictorHoward2",
+        "display": "github.com/VictorHoward2"
+      }
+    ],
+    "summary": "Detail-oriented Software & AI Engineer and Security Specialist graduated from VNU University of Engineering and Technology (UET) with a 3.59/4.00 GPA and 3 years of industry experience at Samsung. Proficient in Python, C++, AI/LLM workflows, automated root cause analysis, computer vision, and web/mobile penetration testing. Combines strong analytical reasoning, technical fact-checking rigor, and multilingual comprehension (Vietnamese, English B1–B2, Chinese HSK 1–2) to deliver high-precision AI Data Annotation, RLHF, Code Evaluation, and Model Testing."
+  },
+  "experience": [
+    {
+      "company": "Samsung Research Vietnam",
+      "role": "Software Developer / AI Engineer / Pentester",
+      "start": "2 Years",
+      "highlights": [
+        "Engineered an automated Root Cause Analysis (RCA) system to parse issue logs, diagnose system failures, and accelerate engineering debugging.",
+        "Developed Security Insight, an AI pipeline utilizing LLMs to collect, summarize, and extract core technical intelligence from security articles and patents.",
+        "Built an AI-powered Security Assistant capable of detecting anomalous user and device behaviors in real time.",
+        "Conducted Web and Mobile Penetration Testing assessments to uncover security vulnerabilities and validate remediation effectiveness."
+      ]
+    },
+    {
+      "company": "Samsung Display Vietnam",
+      "role": "AI Robot Developer",
+      "start": "1 Year",
+      "highlights": [
+        "Developed AI Vision models for automated foreign object detection in high-precision display manufacturing environments.",
+        "Integrated computer vision inference pipelines into industrial robotics to enhance defect detection accuracy and operational reliability."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Security Insight (AI News & Patent Intelligence)",
+      "description": "Automated information retrieval and summarization system extracting actionable findings from technical publications and patents.",
+      "tags": ["Python", "LangChain", "OpenAI API", "Gemini API"]
+    },
+    {
+      "name": "Automated Root Cause Analysis (RCA) Engine",
+      "description": "Intelligent diagnostic tool identifying underlying failure patterns across software and system issue reports.",
+      "tags": ["Python", "LLM APIs", "Log Analytics"]
+    },
+    {
+      "name": "AI Security Assistant & Web/Mobile Pentesting",
+      "description": "Endpoint behavioral anomaly detection model paired with end-to-end vulnerability testing across web and mobile applications.",
+      "tags": ["Python", "PyTorch", "Security Testing Suites"]
+    },
+    {
+      "name": "AI Vision Foreign Object Detection",
+      "description": "Real-time visual inspection pipeline deployed on robotic hardware to identify foreign particles and anomalies.",
+      "tags": ["Python", "C++", "PyTorch", "Computer Vision"]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Programming & Databases",
+      "items": ["Python", "C++", "JavaScript / TypeScript", "SQL"]
+    },
+    {
+      "group": "AI, LLM & Computer Vision",
+      "items": [
+        "PyTorch",
+        "LangChain",
+        "OpenAI API",
+        "Gemini API",
+        "LLM Output Evaluation",
+        "Prompt Engineering",
+        "RAG",
+        "AI Vision"
+      ]
+    },
+    {
+      "group": "Cybersecurity & QA",
+      "items": [
+        "Web & Mobile Penetration Testing",
+        "Behavioral Anomaly Detection",
+        "Automated Root Cause Analysis (RCA)",
+        "Code Debugging"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "VNU University of Engineering and Technology (UET)",
+      "degree": "Bachelor of Computer Science",
+      "start": "Graduated: 2024",
+      "details": "Hanoi, Vietnam · GPA: 3.59 / 4.00"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Junior Penetration Tester",
+      "issuer": "INE",
+      "url": "https://certs.ine.com/f0e28180-7b8d-4eb6-b955-42a4c1703af4#acc.RAGgHY2x"
+    },
+    {
+      "name": "INE Certified Cloud Associate",
+      "issuer": "INE",
+      "url": "https://certs.ine.com/6c01a561-c222-432c-a7c2-9d8192b290be#acc.fY6u1IED"
+    }
+  ],
+  "languages": [
+    { "name": "Vietnamese", "level": "Native" },
+    { "name": "English", "level": "Intermediate / B1–B2 — Technical Reading & Writing" },
+    { "name": "Chinese", "level": "Elementary / HSK 1–2" }
+  ]
+}
